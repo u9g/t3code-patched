@@ -1,0 +1,21 @@
+{
+  "tag": "v0.1.14-nightly.20261201.555000",
+  "version": "0.1.14-nightly.20261201.555000",
+  "upstream_tag": "v0.1.14-nightly.20261201.5550",
+  "upstream_repo": "pingdotgg/t3code",
+  "upstream_sha": "eca5cb0c0f51c33faeb75d7fc7115729a7f20e28",
+  "patch_repo": "u9g/t3code",
+  "patches": [
+    {
+      "branch": "feat/claude-code-cloud",
+      "sha": "3cb6ac5a63a4579e8a517f06f5fca399ead01840"
+    },
+    {
+      "branch": "feat/desktop-update-repository",
+      "sha": "9f444f6398a17ff36170703d534248960a664194"
+    }
+  ],
+  "patched_sha": "d84029a5181b16d230987bbb97c49aa35e9d030d",
+  "run_url": "https://github.com/u9g/t3code-patched/actions/runs/46640225111",
+  "built_at": "2026-12-01T11:56:00Z"
+}
